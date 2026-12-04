@@ -1,15 +1,16 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
+    margin: 0;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
+    background: -moz-linear-gradient(top,  #C23E73 0%, #fdf9bd 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#C23E73),color-stop(2%,#fdf9bd));
+    background: -webkit-linear-gradient(top,  #C23E73 0%,#fdf9bd 2%);
+    background: -o-linear-gradient(top,  #C23E73 0%,#fdf9bd 2%);
+    background: -ms-linear-gradient(top,  #C23E73 0%,#fdf9bd 2%);
+    background: linear-gradient(top,  #C23E73 0%,#fdf9bd 2%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#C23E73', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
     background-color: #fdf9bd; /* Navegadores antiguos */
 }
@@ -18,42 +19,51 @@ body {
 /* estilos de enlace */
 a {
     text-decoration: none;
+    border-bottom: 1px dotted;
+    padding-bottom: 0.1em;
 }
 
 a:link {
-    color: #C00;
+    color: #C23E73;
 }
 a:visited {
-    color: #921A66;
+    color: #86396E;
 }
 a:focus {
-    color: #921A66;
+    color: #86396E;
 }
 a:hover {
-    color: #921A66;
+    color: #86396E;
 }
 a:active {
-    color:#F00;
+    color:#52366F;
 }
 
 /* estilos para la sección de introducción */
 #intro {
     text-align: center;
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+#intro h1 {
+    margin-bottom: 0;
 }
 #intro h2 {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
-    color: #f26521;
+    color: #52366F;
+    margin-top: -10px;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
+    margin: 1em;
 }
 
 /* estilos para la navegación */
 #nav {
-    background-color: #751c54;
+    background-color: #1D356D;
 }
 #nav ul {
     list-style:none;
@@ -69,13 +79,16 @@ a:active {
     color: #fff;
 }
 #nav ul a:focus {
-    color:#FC6
+    color: #fff;
+    background-color: #C23E73;
 }
 #nav ul a:hover {
-    color: #fc6;
+    color: #fff;
+    background-color: #C23E73;
 }
 #nav ul a:active {
-    color:#F00;
+    color: #fff;
+    background-color: #86396E;
 }
 
 /* estilos para la sección de productos */
@@ -84,39 +97,42 @@ a:active {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
-    border: 3px double #FFBC53;
+    border: 3px double #52366F;
+    margin: 1em;
 }
 #products h2 {
     font-size: 1.2em;
-    color: #ac267b;
+    color: #86396E;
     text-align: center;
     text-transform: uppercase;
 }
 #products h3 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
-    border-top: 1px solid #F26521;
-    border-left: 3px solid #F26521;
+    color: #C23E73;
+    border-top: 1px solid #C23E73;
+    border-left: 3px solid #C23E73;
     padding-left: 1em;
+    margin-top: 2.5em;
 }
 
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
-    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    background: #1D356D url(images/ex-circle-corner.gif) no-repeat left top;
     border-radius: 20px;
     font-size: .875em;
     line-height: 1.5;
-    color: #633;
+    color: #fff;
     padding: 1em;
     padding-left: 55px;
+    margin: 1em 10%;
 }
 
 #testimonials h2 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #fff;
     letter-spacing: 3px;
 }
 
@@ -124,11 +140,11 @@ a:active {
 /* estilos varios */
 
 em { 
-    color: #F26521;
+    color: #C23E73;
 }
 
 p#copyright {
-    color:#663333; 
+    color:#52366F;
     font-size: .8em;
     text-align: center;
 }
