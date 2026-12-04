@@ -79,6 +79,7 @@ a:active {
 #products {
     background-color: #FFF;
     line-height: 1.5em;
+    padding: 1em;
 }
 #products h2 {
     font-size: 1.2em;
