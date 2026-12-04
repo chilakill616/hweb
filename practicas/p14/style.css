@@ -98,6 +98,7 @@ a:active {
 
 #testimonials {
     background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    border-radius: 20px;
     font-size: .875em;
     line-height: 1.5;
     color: #633;
