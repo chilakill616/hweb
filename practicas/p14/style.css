@@ -16,6 +16,10 @@ body {
 
 
 /* estilos de enlace */
+a {
+    text-decoration: none;
+}
+
 a:link {
     color: #C00;
 }
@@ -92,6 +96,9 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    border-top: 1px solid #F26521;
+    border-left: 3px solid #F26521;
+    padding-left: 1em;
 }
 
 /* estilos para el cuadro de testimonios */
